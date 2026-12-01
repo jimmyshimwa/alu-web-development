@@ -1,0 +1,68 @@
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  display: flex;
+  flex-direction: row;
+  flex: auto;
+}
+
+article {
+  flex: 2;
+  overflow-y: auto;
+}
+
+aside {
+  flex: 1;
+  overflow-y: auto;
+}
+
+/* Custom styling (colours, backgrounds, borders only) */
+header {
+  background-color: #1b4332;
+  color: #ffffff;
+}
+
+header a {
+  color: #d8f3dc;
+  text-decoration: none;
+}
+
+header a:hover {
+  text-decoration: underline;
+}
+
+article {
+  background-color: #f8fff9;
+  color: #1b1b1b;
+}
+
+article h1 {
+  color: #1b4332;
+}
+
+article h2 {
+  color: #2d6a4f;
+}
+
+article h3 {
+  color: #40916c;
+}
+
+aside {
+  background-color: #e9f5ec;
+  border-left: 3px solid #40916c;
+}
+
+footer {
+  background-color: #1b4332;
+  color: #ffffff;
+  padding: 10px;
+  text-align: center;
+}
+
+footer a {
+  color: #d8f3dc;
+}

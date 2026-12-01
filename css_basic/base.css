@@ -1,0 +1,32 @@
+/* Stand-in base styles (replace with the official base.css if provided) */
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header ul {
+  list-style: none;
+  margin: 0;
+  padding: 10px;
+}
+
+header li {
+  display: inline-block;
+  margin-right: 15px;
+}
+
+.logo {
+  font-size: 2em;
+}
+
+article, aside {
+  padding: 10px;
+}
+
+/* Small screens: stack article and aside */
+@media (max-width: 600px) {
+  .works_on_smartphone main {
+    flex-direction: column;
+  }
+}
